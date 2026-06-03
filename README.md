@@ -1,4 +1,31 @@
-# Learning AWS
+# ☁️ Learning AWS
+
+[![Contributors](https://img.shields.io/github/contributors/Vania-Dev/Learning-AWS?style=for-the-badge&logo=github&label=Contributors&labelColor=101010)](https://github.com/Vania-Dev/Learning-AWS/graphs/contributors)
+[![Forks](https://img.shields.io/github/forks/Vania-Dev/Learning-AWS?style=for-the-badge&logo=github&label=Forks&labelColor=101010)](https://github.com/Vania-Dev/Learning-AWS/forks)
+[![Stars](https://img.shields.io/github/stars/Vania-Dev/Learning-AWS?style=for-the-badge&logo=github&labelColor=101010)](https://github.com/Vania-Dev/Learning-AWS/stargazers)
+[![Issues](https://img.shields.io/github/issues/Vania-Dev/Learning-AWS?style=for-the-badge&logo=github&label=Issues&labelColor=101010)](https://github.com/Vania-Dev/Learning-AWS/issues)
+
+<br />
+<div align="center">
+  <a href="https://github.com/Vania-Dev">
+    <img src="images/vaniadev.png" alt="Logo" width="80" height="80">
+  </a>
+
+  <h3 align="center">Repositorio par Aprender AWS con Python 3 y boto3</h3>
+
+  <a href="https://www.youtube.com/playlist?list=PLZLvS5NXZVytIEOJgVnbQ1MdifOoHIWyA">
+    <img src="images/Learning_AWS.png" alt="Logo" style="height: 60%; width:60%;">
+  </a>
+
+  <p align="center">
+    <br />
+    <a href="https://github.com/Vania-Dev/Learning-AWS/issues/new?labels=bug">Reportar un Error</a>
+    ·
+    <a href="https://github.com/Vania-Dev/Learning-AWS/issues/new?labels=enhancement">Solicitar Mejora</a>
+  </p>
+</div>
+
+---
 
 ## 📖 Introducción
 
@@ -23,7 +50,6 @@ Learning-AWS/
 │   └── upload_files.py          # Sube archivos a S3
 ├── files/                       # Archivos locales para pruebas
 │   └── test.txt
-├── .env                         # Variables de entorno (credenciales AWS)
 ├── .gitignore                   # Archivos ignorados por Git
 ├── .python-version              # Versión de Python del proyecto
 ├── main.py                      # Script principal
@@ -54,7 +80,7 @@ Learning-AWS/
 
 ## 🚀 Instalación y Ejecución
 
-### 1. Instalar UV
+### 1. 📥 Instalar UV
 
 ```bash
 # En Linux/macOS
@@ -64,14 +90,14 @@ curl -LsSf https://astral.sh/uv/install.sh | sh
 powershell -c "irm https://astral.sh/uv/install.ps1 | iex"
 ```
 
-### 2. Clonar el repositorio
+### 2. 📦 Clonar el repositorio
 
 ```bash
 git clone <url-del-repositorio>
 cd Learning-AWS
 ```
 
-### 3. Configurar credenciales de AWS
+### 3. 🔐 Configurar credenciales de AWS
 
 Crea un archivo `.env` en la raíz del proyecto con tus credenciales:
 
@@ -82,13 +108,13 @@ AWS_SECRET_ACCESS_KEY=tu_secret_access_key
 
 > ⚠️ **Importante**: Nunca subas el archivo `.env` a un repositorio público.
 
-### 4. Instalar dependencias
+### 4. ⚙️ Instalar dependencias
 
 ```bash
 uv sync
 ```
 
-### 5. Ejecutar scripts
+### 5. ▶️ Ejecutar scripts
 
 Puedes ejecutar cualquier script usando UV:
 
@@ -118,30 +144,6 @@ uv run python S3/delete_buckets.py
 uv run python main.py
 ```
 
-## 📄 Licencia
-
-MIT License
-
-Copyright (c) 2025
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
-
 ## 🔧 Notas adicionales
 
 ### Configuración de credenciales alternativa
@@ -169,13 +171,32 @@ Este proyecto está en constante desarrollo. Próximamente se agregarán scripts
 - Amazon SQS (Simple Queue Service)
 - Amazon SNS (Simple Notification Service)
 
-## 🤝 Contribuciones
-
-Las contribuciones son bienvenidas. Si deseas agregar nuevos scripts o mejorar los existentes, no dudes en crear un pull request.
-
 ## 📚 Recursos útiles
 
 - [Documentación de boto3](https://boto3.amazonaws.com/v1/documentation/api/latest/index.html)
 - [Documentación de AWS](https://docs.aws.amazon.com/)
 - [Documentación de UV](https://github.com/astral-sh/uv)
 - [AWS Free Tier](https://aws.amazon.com/free/)
+
+---
+
+## 📧 Contacto
+
+[![YouTube](https://img.shields.io/badge/YouTube-vaniadev-FF0000?style=for-the-badge&logo=youtube&logoColor=white&labelColor=101010)](https://youtube.com/@VANIADEV)
+[![Instagram](https://img.shields.io/badge/Instagram-@vania__dev__-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=101010)](https://www.instagram.com/vania_dev_/)
+[![TikTok](https://img.shields.io/badge/TikTok-@vania__dev__-69C9D0?style=for-the-badge&logo=tiktok&logoColor=white&labelColor=101010)](https://www.tiktok.com/@vania_dev_)
+[![Facebook](https://img.shields.io/badge/Facebook-@vaniadev-1877F2?style=for-the-badge&logo=facebook&logoColor=white&labelColor=101010)](https://www.facebook.com/SMAEMX)
+[![Link](https://img.shields.io/badge/Links-vaniadev-39E09B?style=for-the-badge&logo=Linktree&logoColor=white&labelColor=101010)](https://beacons.ai/vaniadev)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ivan_Castañeda-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=101010)](https://www.linkedin.com/in/ivan-castaneda-nazario/)
+[![Web](https://img.shields.io/badge/Web-vaniadev-14a1f0?style=for-the-badge&logo=dev.to&logoColor=white&labelColor=101010)](https://vaniadev.super.site/)
+[![BuyMeACoffee](https://img.shields.io/badge/Buy_Me_A_Coffee-apoya_mi_trabajo-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=white&labelColor=101010)](https://buymeacoffee.com/vania_vaniusha)
+
+---
+
+<div align="center">
+
+**Hazlo con el tipo de ❤️ que deja huellas en el alma**
+
+[⭐ Star this repo](https://github.com/Vania-Dev/Learning-AWS) • [🐛 Reportar Bug](https://github.com/Vania-Dev/Learning-AWS/issues) • [✨ Solicitar Feature](https://github.com/Vania-Dev/Learning-AWS/issues)
+
+</div>
